@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Haibara glass theme",
+    "description": "Glass and lavender for the Harness window: a moonlit night wallpaper behind translucent panels, a frosted sidebar and composer, a lab-coat pet keeping watch in the bottom-right corner, and the sidebar's fish logo swapped for a round portrait avatar. Click the pet for a line, drag it along the edge, × to hide it (a small chip brings it back). Position and hidden state stay in this browser only — the plugin sends no data and makes no model requests. Turning it off restores the stock theme at once.",
+    "detail": "docs/DETAIL.md"
+  }
+}
